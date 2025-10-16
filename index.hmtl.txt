@@ -1,0 +1,140 @@
+<!-- Sa Ki Bon — HTML Email (table-based, inline CSS) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sa Ki Bon — Fresh from the Oven</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    /* Basic reset for some email clients that support <style> */
+    body { margin:0; padding:0; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; background-color:#f6f5f3; }
+    table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+    img { border:0; -ms-interpolation-mode:bicubic; display:block; max-width:100%; height:auto; }
+    a { color:inherit; text-decoration:none; }
+    /* Fallback fonts */
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", Times, serif; }
+    /* Button default (also included inline for clients that strip <style>) */
+    .btn { display:inline-block; padding:12px 20px; border-radius:6px; text-decoration:none; font-weight:600; }
+    @media only screen and (max-width:600px){
+      .container { width:100% !important; }
+      .stack { display:block !important; width:100% !important; }
+      .hero-img { height:auto !important; }
+    }
+  </style>
+</head>
+<body class="sans" style="background-color:#f6f5f3; margin:0; padding:20px;">
+  <!-- Email wrapper -->
+  <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+    <tr>
+      <td align="center">
+        <!-- Main container -->
+        <table class="container" width="600" cellpadding="0" cellspacing="0" role="presentation" style="width:600px; background:#ffffff; border-radius:10px; overflow:hidden;">
+          
+          <!-- Header -->
+          <tr>
+            <td style="padding:20px; text-align:left; background:#fff4e6;">
+              <table width="100%" role="presentation">
+                <tr>
+                  <td style="vertical-align:middle;">
+                    <!-- Logo placeholder -->
+                    <img src="https://via.placeholder.com/140x40?text=Sa+Ki+Bon" alt="Sa Ki Bon logo" width="140" style="display:block;">
+                  </td>
+                  <td align="right" style="vertical-align:middle; font-size:14px; color:#6b6b6b;">
+                    <span style="font-weight:600;">Open Daily</span><br>
+                    7am — 7pm
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Hero -->
+          <tr>
+            <td style="padding:0;">
+              <img class="hero-img" src="https://via.placeholder.com/600x260?text=Fresh+Caribbean+Baked+Goods" alt="Assortment of Haitian baked goods" width="600" style="display:block; width:100%; height:auto;">
+            </td>
+          </tr>
+
+          <!-- Lead copy -->
+          <tr>
+            <td style="padding:22px 30px 10px 30px; color:#333333; font-size:16px; line-height:1.5;">
+              <h1 class="serif" style="margin:0 0 8px 0; font-size:22px; color:#3a2b1f;">Bring the island home — new weekly pastries</h1>
+              <p style="margin:0 0 12px 0;">At <strong>Sa Ki Bon</strong>, we bake traditional Haitian favorites using family recipes: <em>konparet</em>, <em>pain patate</em>, spicy patties, and flaky croissants with tropical fillings. This week’s special: <strong>Mango & Coconut Croissant</strong>.</p>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td style="padding:0 30px 18px 30px;">
+              <table role="presentation" align="center" style="margin:0 auto;">
+                <tr>
+                  <td align="center">
+                    <a href="#" class="btn" style="background:#ff7a59; color:#ffffff; border-radius:8px; padding:12px 20px; display:inline-block; font-weight:700; text-decoration:none;">Order for Pickup</a>
+                  </td>
+                  <td width="12"></td>
+                  <td align="center">
+                    <a href="#" class="btn" style="background:#ffffff; color:#ff7a59; border:2px solid #ff7a59; border-radius:8px; padding:12px 20px; display:inline-block; font-weight:700; text-decoration:none;">View Menu</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 3-column features (stacking on mobile) -->
+          <tr>
+            <td style="padding:0 20px 20px 20px;">
+              <table width="100%" role="presentation">
+                <tr>
+                  <!-- Feature 1 -->
+                  <td class="stack" style="width:33.33%; padding:12px; vertical-align:top;">
+                    <img src="https://via.placeholder.com/150?text=Fresh" alt="Fresh ingredients" width="150" style="border-radius:8px;">
+                    <h3 style="font-size:16px; margin:8px 0 4px 0; color:#3a2b1f;">Made Fresh Daily</h3>
+                    <p style="margin:0; color:#6b6b6b; font-size:13px;">Small batches, local produce, authentic flavors.</p>
+                  </td>
+                  <!-- Feature 2 -->
+                  <td class="stack" style="width:33.33%; padding:12px; vertical-align:top;">
+                    <img src="https://via.placeholder.com/150?text=Family" alt="Family recipes" width="150" style="border-radius:8px;">
+                    <h3 style="font-size:16px; margin:8px 0 4px 0; color:#3a2b1f;">Family Recipes</h3>
+                    <p style="margin:0; color:#6b6b6b; font-size:13px;">Generations of Haitian baking techniques.</p>
+                  </td>
+                  <!-- Feature 3 -->
+                  <td class="stack" style="width:33.33%; padding:12px; vertical-align:top;">
+                    <img src="https://via.placeholder.com/150?text=Coffee" alt="Coffee pairings" width="150" style="border-radius:8px;">
+                    <h3 style="font-size:16px; margin:8px 0 4px 0; color:#3a2b1f;">Coffee Pairings</h3>
+                    <p style="margin:0; color:#6b6b6b; font-size:13px;">Single-origin brew recommendations with each pastry.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Promo / Coupon -->
+          <tr>
+            <td style="padding:18px 30px; background:#fff8f2; text-align:center;">
+              <p style="margin:0 0 8px 0; color:#3a2b1f; font-weight:700;">Limited Time — 15% off your first order</p>
+              <p style="margin:0 0 12px 0; color:#6b6b6b; font-size:14px;">Use code: <strong>SAKIBON15</strong> at checkout. Valid through <em>30 days from receipt</em>.</p>
+              <a href="#" class="btn" style="background:#d94f30; color:#fff; padding:10px 16px; border-radius:6px; font-weight:700; text-decoration:none;">Redeem Offer</a>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:16px 30px; font-size:13px; color:#767676;">
+              <p style="margin:0 0 8px 0;">Sa Ki Bon • 123 Island Ave • Port-au-Flavor, HT 00000</p>
+              <p style="margin:0 0 8px 0;">Prefer not to receive updates? <a href="#" style="color:#6b6b6b; text-decoration:underline;">Unsubscribe</a></p>
+              <p style="margin:0; color:#9b9b9b;">Follow us:
+                <a href="#" style="margin-left:6px; text-decoration:none;">Instagram</a> •
+                <a href="#" style="text-decoration:none;">Facebook</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        <!-- End main container -->
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
+
